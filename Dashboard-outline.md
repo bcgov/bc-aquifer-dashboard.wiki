@@ -4,7 +4,7 @@ The BC Aquifer Dashboard displays current information on the status of BC Aquife
 ***
 
 ## Proposed Structure
-Begin with a very simple dashboard structured to allow forward and backward linkages between Admin units, Aquifers, and wells.  Include A navigation side bar for setting filters and general navigation. 
+Begin with a very simple dashboard structured to allow forward and backward linkages between admin units, aquifers, and wells.  Include A navigation side bar for setting filters and general navigation. 
 
 ### Dashboard A
 This dashboard displays Provincial level rollup information on:
