@@ -4,5 +4,5 @@ Welcome to the bc-aquifer-dashboard wiki!
 |-|-|-|
 |2018-01-18|[[Data Sources]]|In Progress|
 |2018-01-18|[[Dashboard Outline]]|In Progress|
-|2018-01-11|[[Dashboard Task #1]]|In Progress|
+|2018-01-11|[[Dashboard Tasks]|In Progress|
 |2018-01-08|[[Create GitHub Repo]]|Complete|
