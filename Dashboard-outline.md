@@ -15,7 +15,7 @@ This dashboard displays Provincial level rollup information on:
   * Aquifer trend summary (upward, stable, decline)
 
 ### Dashboard B
-This dashboard displays aquifer information filtered by Administrative Unit (Precinct,District,Region)
+This dashboard displays aquifer information filtered by Administrative Unit (Natural Resource Region/District)
   * Artesian advisory: proportions by aquifer area, aquifer count
   * EMS water quality: proportions by aquifer area, aquifer count
   * Hydraulic connectivity to streams with restrictions: proportions by aquifer area, aquifer count
@@ -30,7 +30,8 @@ This dashboard displays aquifer information filtered by Administrative Unit (Pre
   * How many/much licensed well demand within aquifer (how many wells, total licensed demand)
   * Average depth of wells (+graph)
   * Average well yield (+ graph)
-  * List of observation wells
+  * List of observation wells / observation well trend
+  * Near by weather station snowfall/precip graph
   * Aquifer specific links (PGOWN status, 3D model, spatial model indicator)
 
 ### Dashboard D
